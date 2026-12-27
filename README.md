@@ -212,3 +212,8 @@ or use file explorer in your system.
 **EchoJournal - Mood Booster**  
 Helping you reflect, grow, and boost your mood, one entry at a time.
 
+## Project guide
+
+[Business requirements](ENGINEERING.md#business-requirements) · [Architecture](ENGINEERING.md#architecture) · [SDLC](ENGINEERING.md#software-development-lifecycle) · [Future enhancements](ENGINEERING.md#future-enhancements)
+
+The [MIT license](LICENSE) covers original contributions by Rupeshwar Rao. Other contributors retain their rights. Third-party code, course materials, datasets, media and dependencies remain subject to their respective terms.

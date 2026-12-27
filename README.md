@@ -1,4 +1,6 @@
-# <img src="docs/branding/project-icon.png" width="44" alt=""> EchoJournal - Mood Booster
+![EchoJournal project preview](docs/branding/github-social-preview.png)
+
+# EchoJournal - Mood Booster
 
 EchoJournal is a SaaS (Software as a Service) web application designed to help users track their moods, emotions, and journal entries. The platform provides a simple and interactive way to log daily feelings, reflect on emotional patterns, and boost mental well-being.
 
